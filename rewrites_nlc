@@ -33,5 +33,5 @@
 ||bt3.t-ru.org^$dnsrewrite=NOERROR;A;104.21.48.1
 ||bt4.t-ru.org^$dnsrewrite=NOERROR;A;104.21.48.1
 ||gost.run^$dnsrewrite=NOERROR;A;104.21.48.1
-||suno.com^$dnsrewrite=NOERROR;A;8.47.69.0
-||suno.com^$dnsrewrite=NOERROR;A;8.6.112.0
+#||suno.com^$dnsrewrite=NOERROR;A;8.47.69.0
+#||suno.com^$dnsrewrite=NOERROR;A;8.6.112.0
