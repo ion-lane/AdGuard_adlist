@@ -1,5 +1,5 @@
 # Additional domains for AdGuard Home
-# Date: 11 Sep 2026
+# Date: 05 Dec 2026
 
 # Mobile ID
 ||mobileid.megafon.ru^
@@ -20,9 +20,13 @@
 ||ipv4-internet.yandex.net^
 ||ipv6-internet.yandex.net^
 ||ifconfig.me^
-||api.ipify.org^
+||ipify.org^
 ||checkip.amazonaws.com^
 ||ip.mail.ru^
+||ipinfo.io^
+||ipv4only.arpa^
+||whatismyip.help^
+||whatismyip.fit^
 
 # max
 ||calls.okcdn.ru^
