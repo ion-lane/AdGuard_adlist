@@ -1,5 +1,5 @@
 # Additional domains for AdGuard Home
-# Date: 12 Dec 2026
+# Date: 16 Dec 2026
 
 # Mobile ID
 ||mobileid.megafon.ru^
@@ -252,6 +252,7 @@
 
 # others
 @@||tophqcam.com^$important
+||tracking.deluxhost.net^
 ||fingerprint.t-static.ru^
 ||nowupot.com^
 ||fejowor.com^
